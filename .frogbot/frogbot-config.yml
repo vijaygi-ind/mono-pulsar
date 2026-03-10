@@ -1,0 +1,13 @@
+- params:
+    git:
+      repoName: mono-pulsar
+      branches:
+        - frogdev
+    scan:
+      emailReceivers:
+        - vijaygi@jfrog.com
+      projects:
+        - workingDirs:
+            - action
+        - workingDirs:
+            - .
